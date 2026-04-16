@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Power Grid Energy Systems | Solar & Energy Solutions Harare, Zimbabwe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{
+  --sun:#F5A623;
+  --sun-deep:#E8870A;
+  --green:#2DB34A;
+  --green-dark:#1E8C38;
+  --dark:#0A0E1A;
+  --dark2:#111827;
+  --dark3:#1C2333;
+  --card:#1E2535;
+  --border:rgba(255,255,255,0.08);
+  --text:#E8EAED;
+  --muted:#8B95A8;
+  --white:#fff;
+  --radius:12px;
+  --shadow:0 20px 60px rgba(0,0,0,0.5);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Barlow',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--dark2)}
+::-webkit-scrollbar-thumb{background:var(--sun);border-radius:3px}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:0 5%;height:72px;display:flex;align-items:center;justify-content:space-between;background:rgba(10,14,26,0.92);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);transition:all .3s}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--sun),var(--sun-deep));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px}
+.logo-text{line-height:1.1}
+.logo-text .top{font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:800;color:var(--white);letter-spacing:1px}
+.logo-text .btm{font-size:10px;color:var(--sun);font-weight:600;letter-spacing:2px;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:4px;list-style:none}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:8px 14px;border-radius:8px;transition:all .2s}
+.nav-links a:hover{color:var(--white);background:rgba(255,255,255,0.06)}
+.nav-links a.active{color:var(--sun)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.cart-btn{position:relative;background:rgba(245,166,35,0.15);border:1px solid rgba(245,166,35,0.3);border-radius:10px;padding:9px 14px;cursor:pointer;color:var(--sun);font-size:18px;transition:all .3s}
+.cart-btn:hover{background:rgba(245,166,35,0.25)}
+.cart-count{position:absolute;top:-6px;right:-6px;background:var(--sun);color:var(--dark);font-size:10px;font-weight:800;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.btn-cta{background:linear-gradient(135deg,var(--sun),var(--sun-deep));color:var(--dark);font-weight:700;font-size:14px;border:none;padding:10px 22px;border-radius:10px;cursor:pointer;font-family:'Barlow',sans-serif;transition:all .3s;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(245,166,35,0.4)}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px}
+.hamburger span{width:22px;height:2px;background:var(--white);border-radius:2px;transition:all .3s;display:block}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:72px 5% 0}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(135deg,#0A0E1A 0%,#0D1520 40%,#0A1A0D 100%)}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(245,166,35,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(245,166,35,0.03) 1px,transparent 1px);background-size:50px 50px}
+.hero-glow{position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(245,166,35,0.12) 0%,transparent 70%);top:-100px;right:-100px;animation:pulseGlow 4s ease-in-out infinite}
+.hero-glow2{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(45,179,74,0.08) 0%,transparent 70%);bottom:-50px;left:10%;animation:pulseGlow 6s ease-in-out infinite reverse}
+@keyframes pulseGlow{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.1)}}
+.hero-content{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;width:100%;max-width:1300px;margin:0 auto;padding:80px 0}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(245,166,35,0.12);border:1px solid rgba(245,166,35,0.3);border-radius:30px;padding:7px 16px;font-size:12px;color:var(--sun);font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:24px}
+.hero-badge::before{content:'';width:8px;height:8px;background:var(--sun);border-radius:50%;animation:pulseDot 2s infinite}
+@keyframes pulseDot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(1.5)}}
+.hero h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(48px,6vw,82px);font-weight:900;line-height:1.0;color:var(--white);margin-bottom:24px;text-transform:uppercase;letter-spacing:-1px}
+.hero h1 .sun{color:var(--sun)}
+.hero h1 .grn{color:var(--green)}
+.hero-sub{font-size:18px;color:var(--muted);line-height:1.7;margin-bottom:40px;max-width:500px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:48px}
+.btn-outline-sun{background:none;border:2px solid rgba(245,166,35,0.5);color:var(--sun);font-weight:700;font-size:14px;padding:10px 22px;border-radius:10px;cursor:pointer;font-family:'Barlow',sans-serif;transition:all .3s;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn-outline-sun:hover{background:rgba(245,166,35,0.1);border-color:var(--sun)}
+.hero-trust{display:flex;gap:32px;padding-top:32px;border-top:1px solid var(--border)}
+.trust-item{text-align:center}
+.trust-num{font-family:'Barlow Condensed',sans-serif;font-size:32px;font-weight:900;color:var(--sun);display:block}
+.trust-label{font-size:12px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-img-wrap{border-radius:20px;overflow:hidden;position:relative;box-shadow:var(--shadow)}
+.hero-img-wrap img{width:100%;height:460px;object-fit:cover;display:block}
+.hero-img-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(45,179,74,0.2),rgba(245,166,35,0.1))}
+.hero-stat-card{position:absolute;bottom:-24px;left:-24px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 24px;box-shadow:var(--shadow)}
+.hero-stat-card .big{font-family:'Barlow Condensed',sans-serif;font-size:36px;font-weight:900;color:var(--sun)}
+.hero-stat-card .sm{font-size:12px;color:var(--muted)}
+.hero-stat-card2{position:absolute;top:24px;right:-24px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 20px;box-shadow:var(--shadow);display:flex;align-items:center;gap:12px}
+.hero-stat-card2 .icon-wrap{width:40px;height:40px;background:rgba(45,179,74,0.15);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--green);font-size:18px}
+
+/* ── WAVE DIVIDER ── */
+.wave-divider{width:100%;overflow:hidden;line-height:0;background:var(--dark2)}
+.wave-divider svg{display:block}
+
+/* ── SECTIONS ── */
+section{padding:90px 5%}
+.container{max-width:1300px;margin:0 auto}
+.sec-label{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--sun);margin-bottom:12px;display:block}
+.sec-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(36px,4vw,56px);font-weight:900;text-transform:uppercase;color:var(--white);margin-bottom:16px;letter-spacing:-0.5px}
+.sec-title .accent{color:var(--sun)}
+.sec-sub{font-size:17px;color:var(--muted);line-height:1.7;max-width:580px;margin-bottom:56px}
+
+/* ── WHY SECTION ── */
+.why-section{background:var(--dark2)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.why-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:32px 24px;transition:all .3s;position:relative;overflow:hidden;cursor:default}
+.why-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--sun),var(--sun-deep));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.why-card:hover{transform:translateY(-6px);border-color:rgba(245,166,35,0.3);box-shadow:0 20px 40px rgba(0,0,0,0.4)}
+.why-card:hover::before{transform:scaleX(1)}
+.why-icon{width:56px;height:56px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px}
+.why-card h3{font-size:18px;font-weight:700;color:var(--white);margin-bottom:10px}
+.why-card p{font-size:14px;color:var(--muted);line-height:1.7}
+
+/* ── PRODUCTS / SHOP ── */
+.shop-section{background:var(--dark)}
+.shop-filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+.filter-btn{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:30px;padding:9px 20px;color:var(--muted);font-size:13px;font-weight:600;cursor:pointer;transition:all .3s;font-family:'Barlow',sans-serif}
+.filter-btn.active,.filter-btn:hover{background:rgba(245,166,35,0.15);border-color:rgba(245,166,35,0.4);color:var(--sun)}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:24px}
+.product-card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:all .35s;cursor:pointer;position:relative}
+.product-card:hover{transform:translateY(-8px);box-shadow:0 30px 60px rgba(0,0,0,0.5);border-color:rgba(245,166,35,0.3)}
+.product-badge{position:absolute;top:12px;left:12px;z-index:2;background:var(--sun);color:var(--dark);font-size:10px;font-weight:800;padding:4px 10px;border-radius:6px;letter-spacing:1px;text-transform:uppercase}
+.product-badge.hot{background:linear-gradient(135deg,#ff4757,#ff6b81)}
+.product-badge.popular{background:linear-gradient(135deg,var(--green),var(--green-dark))}
+.product-img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .4s}
+.product-card:hover .product-img{transform:scale(1.05)}
+.product-img-placeholder{width:100%;height:220px;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,#1a2035,#0d1520)}
+.product-body{padding:20px}
+.product-name{font-size:18px;font-weight:700;color:var(--white);margin-bottom:6px}
+.product-desc{font-size:13px;color:var(--muted);margin-bottom:16px;line-height:1.5}
+.product-specs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.spec-tag{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:6px;padding:3px 10px;font-size:11px;color:var(--muted);display:flex;align-items:center;gap:4px}
+.spec-tag i{color:var(--green);font-size:10px}
+.product-footer{display:flex;justify-content:space-between;align-items:center;margin-top:4px}
+.product-price{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:900;color:var(--sun)}
+.product-price .currency{font-size:14px;vertical-align:top;margin-top:4px;display:inline-block}
+.add-cart{background:linear-gradient(135deg,var(--sun),var(--sun-deep));border:none;border-radius:10px;padding:10px 16px;cursor:pointer;color:var(--dark);font-size:14px;font-weight:700;transition:all .3s;font-family:'Barlow',sans-serif;display:flex;align-items:center;gap:6px}
+.add-cart:hover{transform:scale(1.05);box-shadow:0 8px 20px rgba(245,166,35,0.4)}
+.product-rating{display:flex;align-items:center;gap:4px;margin-bottom:12px}
+.stars{color:var(--sun);font-size:12px}
+.rating-count{font-size:12px;color:var(--muted)}
+
+/* ── PRODUCT MODAL ── */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.85);z-index:2000;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(8px)}
+.modal-overlay.open{display:flex}
+.modal{background:var(--dark2);border:1px solid var(--border);border-radius:24px;max-width:900px;width:100%;max-height:90vh;overflow-y:auto;position:relative;animation:modalIn .3s ease}
+@keyframes modalIn{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}
+.modal-close{position:absolute;top:20px;right:20px;background:rgba(255,255,255,0.08);border:none;border-radius:8px;width:36px;height:36px;cursor:pointer;color:var(--white);font-size:16px;display:flex;align-items:center;justify-content:center;z-index:10;transition:all .2s}
+.modal-close:hover{background:rgba(255,255,255,0.15)}
+.modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.modal-img-side{border-radius:24px 0 0 24px;overflow:hidden;min-height:400px;position:relative}
+.modal-img-side img{width:100%;height:100%;object-fit:cover}
+.modal-img-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:96px;background:linear-gradient(135deg,#1a2035,#0d1520)}
+.modal-info{padding:40px}
+.modal-tag{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--sun);margin-bottom:12px;display:block}
+.modal-title{font-family:'Barlow Condensed',sans-serif;font-size:36px;font-weight:900;color:var(--white);margin-bottom:12px;text-transform:uppercase;line-height:1.1}
+.modal-price{font-family:'Barlow Condensed',sans-serif;font-size:44px;font-weight:900;color:var(--sun);margin-bottom:20px}
+.modal-desc{font-size:15px;color:var(--muted);line-height:1.7;margin-bottom:24px}
+.modal-includes{margin-bottom:28px}
+.modal-includes h4{font-size:14px;font-weight:700;color:var(--white);margin-bottom:12px;text-transform:uppercase;letter-spacing:1px}
+.modal-includes ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.modal-includes li{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.modal-includes li::before{content:'✓';color:var(--green);font-weight:800;font-size:12px}
+.modal-qty{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.modal-qty label{font-size:13px;color:var(--muted);font-weight:600}
+.qty-control{display:flex;align-items:center;gap:0;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.qty-btn{background:rgba(255,255,255,0.05);border:none;width:36px;height:36px;cursor:pointer;color:var(--white);font-size:16px;transition:all .2s}
+.qty-btn:hover{background:rgba(245,166,35,0.15);color:var(--sun)}
+.qty-num{width:44px;height:36px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;color:var(--white);border-left:1px solid var(--border);border-right:1px solid var(--border)}
+.modal-actions{display:flex;flex-direction:column;gap:12px}
+.btn-add-full{background:linear-gradient(135deg,var(--sun),var(--sun-deep));border:none;border-radius:12px;padding:14px;cursor:pointer;color:var(--dark);font-size:16px;font-weight:800;transition:all .3s;font-family:'Barlow Condensed',sans-serif;letter-spacing:1px;display:flex;align-items:center;justify-content:center;gap:10px}
+.btn-add-full:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(245,166,35,0.4)}
+.btn-whatsapp{background:rgba(37,211,102,0.15);border:1px solid rgba(37,211,102,0.4);border-radius:12px;padding:13px;cursor:pointer;color:#25d366;font-size:15px;font-weight:700;transition:all .3s;font-family:'Barlow',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px}
+.btn-whatsapp:hover{background:rgba(37,211,102,0.25)}
+
+/* ── CART SIDEBAR ── */
+.cart-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:1500;display:none;backdrop-filter:blur(4px)}
+.cart-overlay.open{display:block}
+.cart-sidebar{position:fixed;top:0;right:-480px;width:460px;height:100vh;background:var(--dark2);border-left:1px solid var(--border);z-index:1501;transition:right .4s cubic-bezier(0.4,0,0.2,1);display:flex;flex-direction:column;padding:28px}
+.cart-sidebar.open{right:0}
+.cart-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.cart-header h3{font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:900;color:var(--white);letter-spacing:1px}
+.cart-close{background:rgba(255,255,255,0.08);border:none;border-radius:8px;width:36px;height:36px;cursor:pointer;color:var(--white);font-size:18px}
+.cart-items{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+.cart-item{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px}
+.cart-item-icon{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,#1a2035,#0d1520);display:flex;align-items:center;justify-content:center;font-size:28px;flex-shrink:0}
+.cart-item-info{flex:1}
+.cart-item-name{font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px}
+.cart-item-price{font-family:'Barlow Condensed',sans-serif;font-size:20px;font-weight:800;color:var(--sun)}
+.cart-item-remove{background:none;border:none;color:var(--muted);cursor:pointer;font-size:16px;transition:color .2s;padding:4px}
+.cart-item-remove:hover{color:#ff4757}
+.cart-empty{text-align:center;padding:60px 0;color:var(--muted)}
+.cart-empty i{font-size:48px;color:rgba(255,255,255,0.1);margin-bottom:16px;display:block}
+.cart-footer{padding-top:24px;border-top:1px solid var(--border);margin-top:20px}
+.cart-total{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.cart-total .label{font-size:14px;color:var(--muted)}
+.cart-total .amount{font-family:'Barlow Condensed',sans-serif;font-size:30px;font-weight:900;color:var(--sun)}
+.btn-checkout{background:linear-gradient(135deg,var(--sun),var(--sun-deep));border:none;border-radius:12px;padding:16px;cursor:pointer;color:var(--dark);font-size:17px;font-weight:800;transition:all .3s;font-family:'Barlow Condensed',sans-serif;letter-spacing:1px;width:100%;display:flex;align-items:center;justify-content:center;gap:10px}
+.btn-checkout:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(245,166,35,0.4)}
+.btn-wa-order{background:rgba(37,211,102,0.12);border:1px solid rgba(37,211,102,0.3);border-radius:12px;padding:13px;cursor:pointer;color:#25d366;font-size:14px;font-weight:700;transition:all .3s;font-family:'Barlow',sans-serif;width:100%;display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;text-decoration:none}
+.btn-wa-order:hover{background:rgba(37,211,102,0.2)}
+
+/* ── GALLERY ── */
+.gallery-section{background:var(--dark3)}
+.gallery-grid{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:200px 200px;gap:12px}
+.gallery-item{border-radius:12px;overflow:hidden;position:relative;cursor:pointer}
+.gallery-item:first-child{grid-row:1/3}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-item-placeholder{width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:48px;transition:transform .4s}
+.gallery-overlay{position:absolute;inset:0;background:linear-gradient(transparent,rgba(0,0,0,0.6));opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:16px}
+.gallery-item:hover .gallery-overlay{opacity:1}
+.gallery-label{color:white;font-weight:700;font-size:14px}
+
+/* ── PROCESS ── */
+.process-section{background:var(--dark2)}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;position:relative}
+.process-grid::after{content:'';position:absolute;top:40px;left:12.5%;right:12.5%;height:2px;background:linear-gradient(90deg,var(--sun),var(--green));z-index:0}
+.process-step{text-align:center;position:relative;z-index:1}
+.step-circle{width:80px;height:80px;border-radius:50%;background:var(--card);border:3px solid var(--sun);display:flex;align-items:center;justify-content:center;margin:0 auto 24px;font-size:28px;color:var(--sun);transition:all .3s;box-shadow:0 0 0 6px rgba(245,166,35,0.1)}
+.process-step:hover .step-circle{background:rgba(245,166,35,0.15);transform:scale(1.1)}
+.process-step h3{font-size:17px;font-weight:700;color:var(--white);margin-bottom:10px}
+.process-step p{font-size:13px;color:var(--muted);line-height:1.6}
+
+/* ── TESTIMONIALS ── */
+.testimonials-section{background:var(--dark)}
+.testimonials-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.testi-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;transition:all .3s}
+.testi-card:hover{border-color:rgba(245,166,35,0.2);transform:translateY(-4px)}
+.testi-stars{color:var(--sun);font-size:14px;margin-bottom:16px}
+.testi-text{font-size:15px;color:rgba(255,255,255,0.8);line-height:1.7;margin-bottom:24px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:12px}
+.testi-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--sun),var(--sun-deep));display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--dark);font-family:'Barlow Condensed',sans-serif;font-size:18px}
+.testi-name{font-weight:700;color:var(--white);font-size:14px}
+.testi-loc{font-size:12px;color:var(--muted)}
+
+/* ── CTA ── */
+.cta-section{background:linear-gradient(135deg,#0d1a08,#0A1A0D);position:relative;overflow:hidden}
+.cta-glow{position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(45,179,74,0.15) 0%,transparent 70%);top:-100px;right:-100px}
+.cta-glow2{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(245,166,35,0.1) 0%,transparent 70%);bottom:-100px;left:10%}
+.cta-content{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.cta-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(40px,4vw,62px);font-weight:900;color:var(--white);text-transform:uppercase;line-height:1.05;margin-bottom:20px}
+.cta-title .sun{color:var(--sun)}
+.cta-sub{font-size:17px;color:var(--muted);line-height:1.7;margin-bottom:36px}
+.cta-btns{display:flex;gap:16px;flex-wrap:wrap}
+.cta-right{display:flex;flex-direction:column;gap:16px}
+.cta-info-card{background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;align-items:flex-start;gap:16px;transition:all .3s}
+.cta-info-card:hover{border-color:rgba(245,166,35,0.3);background:rgba(245,166,35,0.05)}
+.cta-info-icon{width:48px;height:48px;border-radius:12px;background:rgba(245,166,35,0.15);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--sun);flex-shrink:0}
+.cta-info-card h4{font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px}
+.cta-info-card p{font-size:13px;color:var(--muted)}
+
+/* ── CONTACT ── */
+.contact-section{background:var(--dark2)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.contact-form{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:40px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{margin-bottom:20px}
+.form-group label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:8px;text-transform:uppercase;letter-spacing:0.5px}
+.form-group input,.form-group select,.form-group textarea{width:100%;background:rgba(255,255,255,0.05);border:1px solid var(--border);border-radius:10px;padding:12px 16px;color:var(--white);font-size:14px;font-family:'Barlow',sans-serif;outline:none;transition:all .3s}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:rgba(245,166,35,0.5);background:rgba(245,166,35,0.05);box-shadow:0 0 0 4px rgba(245,166,35,0.08)}
+.form-group select option{background:var(--dark2)}
+.form-group textarea{min-height:120px;resize:vertical}
+.btn-submit{width:100%;background:linear-gradient(135deg,var(--sun),var(--sun-deep));border:none;border-radius:12px;padding:15px;cursor:pointer;color:var(--dark);font-size:17px;font-weight:800;font-family:'Barlow Condensed',sans-serif;letter-spacing:1px;transition:all .3s;display:flex;align-items:center;justify-content:center;gap:10px}
+.btn-submit:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(245,166,35,0.4)}
+.contact-info h2{font-family:'Barlow Condensed',sans-serif;font-size:42px;font-weight:900;color:var(--white);text-transform:uppercase;margin-bottom:20px;line-height:1.1}
+.contact-info p{font-size:16px;color:var(--muted);line-height:1.7;margin-bottom:36px}
+.contact-details{display:flex;flex-direction:column;gap:20px}
+.contact-detail{display:flex;gap:16px;align-items:flex-start}
+.cd-icon{width:48px;height:48px;border-radius:12px;background:rgba(245,166,35,0.12);border:1px solid rgba(245,166,35,0.2);display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--sun);flex-shrink:0;transition:all .3s}
+.contact-detail:hover .cd-icon{background:rgba(245,166,35,0.2)}
+.cd-info h4{font-size:14px;font-weight:700;color:var(--white);margin-bottom:4px}
+.cd-info p{font-size:14px;color:var(--muted)}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:32px}
+.hour-item{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:12px 16px}
+.hour-item .day{font-size:12px;color:var(--muted);margin-bottom:4px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px}
+.hour-item .time{font-size:14px;font-weight:700;color:var(--white)}
+
+/* ── FOOTER ── */
+footer{background:var(--dark);border-top:1px solid var(--border);padding:70px 5% 36px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:56px}
+.footer-brand p{font-size:14px;color:var(--muted);line-height:1.7;margin:16px 0 24px;max-width:280px}
+.footer-social{display:flex;gap:10px}
+.soc-btn{width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.05);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:15px;text-decoration:none;transition:all .3s}
+.soc-btn:hover{background:rgba(245,166,35,0.15);color:var(--sun);border-color:rgba(245,166,35,0.3)}
+.footer-col h4{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:2px;color:var(--sun);margin-bottom:20px}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:12px}
+.footer-links a{font-size:14px;color:var(--muted);text-decoration:none;transition:color .2s}
+.footer-links a:hover{color:var(--white)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;border-top:1px solid var(--border);padding-top:28px}
+.footer-copy{font-size:13px;color:rgba(255,255,255,0.3)}
+
+/* ── ANIMATIONS ── */
+.aos{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.aos.visible{opacity:1;transform:translateY(0)}
+.aos-d1{transition-delay:.1s}.aos-d2{transition-delay:.2s}.aos-d3{transition-delay:.3s}.aos-d4{transition-delay:.4s}
+
+/* ── MOBILE ── */
+.mobile-menu{display:none;position:fixed;top:72px;left:0;right:0;background:rgba(10,14,26,0.98);backdrop-filter:blur(20px);z-index:999;padding:24px 5%;border-bottom:1px solid var(--border)}
+.mobile-menu.open{display:block}
+.mobile-menu ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+.mobile-menu a{display:block;padding:12px 16px;color:var(--muted);text-decoration:none;font-size:16px;font-weight:600;border-radius:8px;transition:all .2s}
+.mobile-menu a:hover{background:rgba(255,255,255,0.05);color:var(--white)}
+
+/* Floating WhatsApp */
+.float-wa{position:fixed;bottom:32px;right:32px;z-index:900;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;font-size:28px;color:white;text-decoration:none;box-shadow:0 8px 24px rgba(37,211,102,0.4);animation:floatWA 3s ease-in-out infinite}
+@keyframes floatWA{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* Toast */
+.toast{position:fixed;bottom:100px;right:32px;background:var(--green);color:white;padding:14px 24px;border-radius:12px;font-weight:700;font-size:14px;z-index:3000;transform:translateY(20px);opacity:0;transition:all .3s;pointer-events:none;display:flex;align-items:center;gap:8px}
+.toast.show{transform:translateY(0);opacity:1}
+
+@media(max-width:1024px){
+  .hero-content{grid-template-columns:1fr;gap:40px}
+  .hero-visual{display:none}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .process-grid{grid-template-columns:1fr 1fr}
+  .process-grid::after{display:none}
+  .testimonials-grid{grid-template-columns:1fr}
+  .cta-content{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .gallery-item:first-child{grid-row:auto}
+  .modal-grid{grid-template-columns:1fr}
+  .modal-img-side{min-height:250px;border-radius:24px 24px 0 0}
+}
+@media(max-width:768px){
+  .nav-links,.nav-right .btn-cta{display:none}
+  .hamburger{display:flex}
+  section{padding:60px 5%}
+  .why-grid{grid-template-columns:1fr}
+  .products-grid{grid-template-columns:1fr}
+  .hero-trust{gap:16px}
+  .form-row{grid-template-columns:1fr}
+  .cart-sidebar{width:100%;right:-100%}
+  .footer-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:1fr}
+  .hours-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════ NAV ═══════════════════════════════════ -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="logo-icon">☀️</div>
+    <div class="logo-text">
+      <div class="top">POWER GRID</div>
+      <div class="btm">Energy Systems</div>
+    </div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#solutions">Solutions</a></li>
+    <li><a href="#gallery">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="cart-btn" onclick="toggleCart()" title="View Cart">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <a href="tel:+263788888390" class="btn-cta"><i class="fas fa-phone"></i> +263 78 888 8390</a>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#solutions">Solutions</a></li>
+    <li><a href="#gallery">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+
+  <div class="hero-content">
+    <div>
+      <div class="hero-badge">⚡ Zimbabwe's Trusted Solar Experts</div>
+      <h1>
+        Power Your<br>
+        <span class="sun">Future</span><br>
+        <span class="grn">Go Solar.</span>
+      </h1>
+      <p class="hero-sub">
+        Reliable, eco-friendly power solutions for homes and businesses in Harare. Custom-designed solar systems that slash your electricity costs and free you from load-shedding — forever.
+      </p>
+      <div class="hero-ctas">
+        <a href="#shop" class="btn-cta"><i class="fas fa-solar-panel"></i> Shop Solar Systems</a>
+        <a href="#contact" class="btn-outline-sun"><i class="fas fa-calculator"></i> Get Free Quote</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><span class="trust-num">500+</span><span class="trust-label">Installations</span></div>
+        <div class="trust-item"><span class="trust-num">5yr</span><span class="trust-label">Warranty</span></div>
+        <div class="trust-item"><span class="trust-num">24/7</span><span class="trust-label">Support</span></div>
+        <div class="trust-item"><span class="trust-num">0%</span><span class="trust-label">Load-shedding</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=700&q=85" alt="Solar Panels Installation">
+        <div class="hero-img-overlay"></div>
+      </div>
+      <div class="hero-stat-card">
+        <div class="big">85%</div>
+        <div class="sm">Average bill reduction</div>
+      </div>
+      <div class="hero-stat-card2">
+        <div class="icon-wrap"><i class="fas fa-leaf"></i></div>
+        <div>
+          <div style="font-size:15px;font-weight:700;color:var(--white)">Eco Certified</div>
+          <div style="font-size:12px;color:var(--muted)">Clean Energy</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ WHY SECTION ═══════════════════════════════════ -->
+<section class="why-section" id="solutions">
+  <div class="container">
+    <div class="aos">
+      <span class="sec-label">Why Choose Us</span>
+      <h2 class="sec-title">Get Reliable, <span class="accent">Eco-Friendly</span> Power</h2>
+      <p class="sec-sub">Local expertise, top-quality gear, and after-sales support that actually shows up. We design and install custom solar systems for homes and businesses across Harare.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card aos aos-d1">
+        <div class="why-icon" style="background:rgba(245,166,35,0.12)">🔧</div>
+        <h3>Custom Design</h3>
+        <p>Every system is engineered specifically for your energy needs — no one-size-fits-all. We assess your load, usage patterns, and budget to design the perfect setup.</p>
+      </div>
+      <div class="why-card aos aos-d2">
+        <div class="why-icon" style="background:rgba(45,179,74,0.12)">⚡</div>
+        <h3>Top-Quality Gear</h3>
+        <p>We stock industry-leading brands: SUN-SYNK, MUST, Deye, Svolt, and more — all backed by manufacturer warranties and our own 5-year installation guarantee.</p>
+      </div>
+      <div class="why-card aos aos-d3">
+        <div class="why-icon" style="background:rgba(245,166,35,0.12)">🌍</div>
+        <h3>Local Expertise</h3>
+        <p>Based right here in Harare. We understand Zimbabwe's grid conditions, load-shedding schedules, and what it takes to keep your power on 24/7.</p>
+      </div>
+      <div class="why-card aos aos-d4">
+        <div class="why-icon" style="background:rgba(37,211,102,0.12)">📞</div>
+        <h3>After-Sales Support</h3>
+        <p>We don't disappear after installation. Our team is available for monitoring, maintenance, and rapid response if anything ever needs attention.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ SHOP ═══════════════════════════════════ -->
+<section class="shop-section" id="shop">
+  <div class="container">
+    <div class="aos" style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px;margin-bottom:32px">
+      <div>
+        <span class="sec-label">Our Store</span>
+        <h2 class="sec-title">Solar Systems & <span class="accent">Batteries</span></h2>
+        <p class="sec-sub" style="margin-bottom:0">Click any product to view full details, specs, and order options.</p>
+      </div>
+      <a href="#contact" class="btn-cta"><i class="fas fa-tools"></i> Request Custom Quote</a>
+    </div>
+
+    <div class="shop-filter aos">
+      <button class="filter-btn active" data-filter="all">All Products</button>
+      <button class="filter-btn" data-filter="solar">Solar Packages</button>
+      <button class="filter-btn" data-filter="battery">Batteries</button>
+      <button class="filter-btn" data-filter="hybrid">Hybrid Systems</button>
+      <button class="filter-btn" data-filter="starter">Starter Systems</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <!-- Products injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ GALLERY ═══════════════════════════════════ -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="aos" style="text-align:center;margin-bottom:48px">
+      <span class="sec-label">Our Work</span>
+      <h2 class="sec-title">Real <span class="accent">Installations</span></h2>
+      <p class="sec-sub" style="margin:0 auto">Every project is done with precision. Here's a glimpse of what we've built across Harare.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=800&q=80" alt="Large Installation">
+        <div class="gallery-overlay"><span class="gallery-label">5kW Residential — Borrowdale</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=500&q=80" alt="Rooftop Solar">
+        <div class="gallery-overlay"><span class="gallery-label">Commercial Rooftop</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=500&q=80" alt="Solar Farm">
+        <div class="gallery-overlay"><span class="gallery-label">10kW Business System</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=500&q=80" alt="Battery Storage">
+        <div class="gallery-overlay"><span class="gallery-label">Lithium Battery Bank</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1580139456680-56d6591feaab?w=500&q=80" alt="Panel Installation">
+        <div class="gallery-overlay"><span class="gallery-label">3.2kW Home — Glen Lorne</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ PROCESS ═══════════════════════════════════ -->
+<section class="process-section">
+  <div class="container">
+    <div class="aos" style="text-align:center;margin-bottom:64px">
+      <span class="sec-label">How It Works</span>
+      <h2 class="sec-title">From Quote to <span class="accent">Power On</span></h2>
+    </div>
+    <div class="process-grid">
+      <div class="process-step aos">
+        <div class="step-circle">📋</div>
+        <h3>Free Consultation</h3>
+        <p>We assess your energy needs, current setup, and budget. 100% free, no obligation.</p>
+      </div>
+      <div class="process-step aos aos-d1">
+        <div class="step-circle">🔬</div>
+        <h3>Custom Design</h3>
+        <p>Our engineers design the optimal system — inverter, battery, and panels matched perfectly.</p>
+      </div>
+      <div class="process-step aos aos-d2">
+        <div class="step-circle">🔧</div>
+        <h3>Professional Install</h3>
+        <p>Certified technicians install your system cleanly and safely. Usually 1–2 days.</p>
+      </div>
+      <div class="process-step aos aos-d3">
+        <div class="step-circle">✅</div>
+        <h3>Power On & Support</h3>
+        <p>System commissioning, full handover training, and ongoing 24/7 support from our team.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ TESTIMONIALS ═══════════════════════════════════ -->
+<section class="testimonials-section">
+  <div class="container">
+    <div class="aos" style="margin-bottom:48px">
+      <span class="sec-label">Client Reviews</span>
+      <h2 class="sec-title">What Our <span class="accent">Clients Say</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card aos">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Best investment I've made. Load-shedding doesn't affect us at all anymore. The team was professional, clean and finished the job in one day. Highly recommend!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">TM</div>
+          <div><div class="testi-name">Tatenda Mhaka</div><div class="testi-loc">Homeowner, Borrowdale</div></div>
+        </div>
+      </div>
+      <div class="testi-card aos aos-d1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Power Grid installed a 5kW system for our restaurant. We now run 24 hours without any disruption. Our electricity bill dropped by 90%. Incredible ROI!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SN</div>
+          <div><div class="testi-name">Simba Ncube</div><div class="testi-loc">Business Owner, CBD Harare</div></div>
+        </div>
+      </div>
+      <div class="testi-card aos aos-d2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"From quote to installation in under a week. The Svolt batteries they recommended have been rock solid. Great after-sales support too — they actually answer the phone!"</p>
+        <div class="testi-author">
+          <div class="testi-avatar">CR</div>
+          <div><div class="testi-name">Clara Rusike</div><div class="testi-loc">Homeowner, Glen Lorne</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ CTA ═══════════════════════════════════ -->
+<section class="cta-section">
+  <div class="cta-glow"></div>
+  <div class="cta-glow2"></div>
+  <div class="container">
+    <div class="cta-content">
+      <div class="aos">
+        <h2 class="cta-title">Ready to <span class="sun">Power</span><br>Your Future?</h2>
+        <p class="cta-sub">Join 500+ homes and businesses in Harare that have already made the switch to clean, reliable solar energy. Get your free consultation today.</p>
+        <div class="cta-btns">
+          <a href="#contact" class="btn-cta"><i class="fas fa-solar-panel"></i> Get Free Quote</a>
+          <a href="#shop" class="btn-outline-sun"><i class="fas fa-store"></i> Browse Products</a>
+        </div>
+      </div>
+      <div class="cta-right aos">
+        <div class="cta-info-card">
+          <div class="cta-info-icon"><i class="fas fa-clock"></i></div>
+          <div><h4>Fast Turnaround</h4><p>Most residential installations completed within 1–2 business days after order confirmation.</p></div>
+        </div>
+        <div class="cta-info-card">
+          <div class="cta-info-icon"><i class="fas fa-shield-alt"></i></div>
+          <div><h4>5-Year Warranty</h4><p>All installations come with a comprehensive 5-year workmanship warranty, plus manufacturer guarantees.</p></div>
+        </div>
+        <div class="cta-info-card">
+          <div class="cta-info-icon"><i class="fas fa-phone-alt"></i></div>
+          <div><h4>Always Available</h4><p>Call or WhatsApp us on +263 78 888 8390 any time. We're here when you need us.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ CONTACT ═══════════════════════════════════ -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="aos">
+        <span class="sec-label">Contact Us</span>
+        <h2 class="contact-info" style="font-family:'Barlow Condensed',sans-serif;font-size:42px;font-weight:900;color:var(--white);text-transform:uppercase;margin-bottom:20px;line-height:1.1">Get Your <span style="color:var(--sun)">Free</span><br>Solar Quote</h2>
+        <p style="font-size:16px;color:var(--muted);line-height:1.7;margin-bottom:36px">Tell us about your energy needs and we'll design the perfect system for your home or business — at no cost and no obligation.</p>
+
+        <div class="contact-details">
+          <div class="contact-detail">
+            <div class="cd-icon"><i class="fas fa-phone"></i></div>
+            <div class="cd-info"><h4>Call / WhatsApp</h4><p>+263 78 888 8390</p></div>
+          </div>
+          <div class="contact-detail">
+            <div class="cd-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="cd-info"><h4>Location</h4><p>Harare, Zimbabwe</p></div>
+          </div>
+          <div class="contact-detail">
+            <div class="cd-icon"><i class="fab fa-whatsapp"></i></div>
+            <div class="cd-info"><h4>WhatsApp Business</h4><p>Chat with us anytime on WhatsApp</p></div>
+          </div>
+        </div>
+
+        <div class="hours-grid" style="margin-top:32px">
+          <div class="hour-item"><div class="day">Mon – Fri</div><div class="time">08:00 – 17:00</div></div>
+          <div class="hour-item"><div class="day">Saturday</div><div class="time">08:00 – 13:00</div></div>
+          <div class="hour-item"><div class="day">Sunday</div><div class="time">By Appointment</div></div>
+          <div class="hour-item"><div class="day">Emergency</div><div class="time">24/7 WhatsApp</div></div>
+        </div>
+      </div>
+
+      <div class="contact-form aos">
+        <h3 style="font-family:'Barlow Condensed',sans-serif;font-size:26px;font-weight:900;color:var(--white);margin-bottom:28px;text-transform:uppercase">Request a Quote</h3>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" placeholder="Tatenda"></div>
+          <div class="form-group"><label>Last Name</label><input type="text" placeholder="Mhaka"></div>
+        </div>
+        <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" placeholder="+263 7XX XXX XXX"></div>
+        <div class="form-group"><label>Location in Harare</label><input type="text" placeholder="e.g. Borrowdale, Glen Lorne, CBD..."></div>
+        <div class="form-group">
+          <label>System Type Interested In</label>
+          <select>
+            <option>Select a system...</option>
+            <option>1kVA Starter Package ($650)</option>
+            <option>1.5kVA System ($680)</option>
+            <option>3.2kW MUST Package ($1,160)</option>
+            <option>3.6kVA 24V System ($1,370)</option>
+            <option>5.2kVA 48V System ($1,650)</option>
+            <option>5kW SUN-SYNK ($2,300)</option>
+            <option>6.2kW 48V Package ($1,830)</option>
+            <option>Svolt Lithium Battery ($1,350)</option>
+            <option>Deye Lithium Battery ($1,700)</option>
+            <option>Custom / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Message</label><textarea placeholder="Tell us about your home / business, how many appliances, any specific requirements..."></textarea></div>
+        <button class="btn-submit" onclick="submitQuote(event)"><i class="fas fa-paper-plane"></i> SEND QUOTE REQUEST</button>
+        <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:12px"><i class="fas fa-lock"></i> We respond within 2 hours during business hours</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" style="margin-bottom:0">
+          <div class="logo-icon">☀️</div>
+          <div class="logo-text">
+            <div class="top">POWER GRID</div>
+            <div class="btm">Energy Systems</div>
+          </div>
+        </a>
+        <p>Get reliable, eco-friendly power with PowerGrid Energy Systems. We design and install custom solar systems for homes and businesses in Harare, boosting energy independence and cutting costs.</p>
+        <div class="footer-social">
+          <a href="#" class="soc-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/263788888390" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="soc-btn"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Products</h4>
+        <ul class="footer-links">
+          <li><a href="#shop">1kVA Starter Package</a></li>
+          <li><a href="#shop">3.2kW MUST System</a></li>
+          <li><a href="#shop">5kW SUN-SYNK</a></li>
+          <li><a href="#shop">6.2kW 48V System</a></li>
+          <li><a href="#shop">Svolt Lithium Battery</a></li>
+          <li><a href="#shop">Deye Lithium Battery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#contact">Residential Solar</a></li>
+          <li><a href="#contact">Commercial Solar</a></li>
+          <li><a href="#contact">Battery Storage</a></li>
+          <li><a href="#contact">System Design</a></li>
+          <li><a href="#contact">Maintenance</a></li>
+          <li><a href="#contact">System Upgrades</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+263788888390">+263 78 888 8390</a></li>
+          <li><a href="https://wa.me/263788888390">WhatsApp Us</a></li>
+          <li><a href="#contact">Get a Quote</a></li>
+          <li><a href="#gallery">View Projects</a></li>
+        </ul>
+        <div style="margin-top:20px;background:rgba(245,166,35,0.08);border:1px solid rgba(245,166,35,0.2);border-radius:10px;padding:14px">
+          <div style="font-size:11px;color:var(--sun);font-weight:700;margin-bottom:6px;letter-spacing:1px">BUSINESS HOURS</div>
+          <div style="font-size:13px;color:var(--muted)">Mon–Fri: 08:00–17:00</div>
+          <div style="font-size:13px;color:var(--muted)">Sat: 08:00–13:00</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Power Grid Energy Systems. All rights reserved. Harare, Zimbabwe.</div>
+      <div style="display:flex;gap:20px">
+        <a href="#" style="font-size:13px;color:rgba(255,255,255,0.3);text-decoration:none">Privacy</a>
+        <a href="#" style="font-size:13px;color:rgba(255,255,255,0.3);text-decoration:none">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════ PRODUCT MODAL ═══════════════════════════════════ -->
+<div class="modal-overlay" id="productModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    <div class="modal-grid">
+      <div class="modal-img-side" id="modalImgSide">
+        <div class="modal-img-placeholder" id="modalEmoji"></div>
+      </div>
+      <div class="modal-info">
+        <span class="modal-tag" id="modalTag"></span>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <div class="modal-price" id="modalPrice"></div>
+        <p class="modal-desc" id="modalDesc"></p>
+        <div class="modal-includes">
+          <h4>Package Includes</h4>
+          <ul id="modalIncludes"></ul>
+        </div>
+        <div class="modal-qty">
+          <label>Quantity</label>
+          <div class="qty-control">
+            <button class="qty-btn" onclick="changeQty(-1)">−</button>
+            <div class="qty-num" id="qtyNum">1</div>
+            <button class="qty-btn" onclick="changeQty(1)">+</button>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button class="btn-add-full" id="modalAddBtn" onclick="addToCartFromModal()"><i class="fas fa-shopping-cart"></i> ADD TO CART</button>
+          <a class="btn-whatsapp" id="modalWaBtn" href="#" target="_blank"><i class="fab fa-whatsapp"></i> Order via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════ CART SIDEBAR ═══════════════════════════════════ -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>🛒 YOUR CART</h3>
+    <button class="cart-close" onclick="toggleCart()"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <div class="cart-empty"><i class="fas fa-solar-panel"></i><p>Your cart is empty.<br>Add a solar system to get started!</p></div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span class="label">Total</span>
+      <span class="amount" id="cartTotal">US$0</span>
+    </div>
+    <button class="btn-checkout" onclick="checkout()"><i class="fas fa-bolt"></i> PROCEED TO ORDER</button>
+    <a class="btn-wa-order" id="waOrderBtn" href="#" target="_blank"><i class="fab fa-whatsapp"></i> Order via WhatsApp</a>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg"></span></div>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/263788888390?text=Hi%20Power%20Grid!%20I'm%20interested%20in%20your%20solar%20systems." class="float-wa" target="_blank" title="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+// ═══════════════════ PRODUCTS DATA ═══════════════════
+const products = [
+  {
+    id:1, name:"6.2kW 48V Package", category:"hybrid",
+    price:1830, emoji:"🔆",
+    badge:"Best Value", badgeClass:"",
+    img:"https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&q=80",
+    desc:"Our flagship hybrid solar package — powerful enough for a large family home or small business. Handles heavy loads including air conditioners, fridges, and computers.",
+    specs:["6.2kW Output","48V System","Hybrid Inverter","Grid-Tie Ready"],
+    includes:["6.2kW Hybrid Inverter","6 x 415W Solar Panels","48V Battery Bank","AC/DC Cabling & Mounting","Professional Installation","5-Year Warranty","System Monitoring App"],
+    rating:4.9, reviews:47
+  },
+  {
+    id:2, name:"5kW SUN-SYNK", category:"hybrid",
+    price:2300, emoji:"☀️",
+    badge:"Popular", badgeClass:"popular",
+    img:"https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?w=600&q=80",
+    desc:"The SUN-SYNK 5kW is the gold standard for premium residential solar. Ultra-reliable, with an advanced BMS and seamless grid/battery switching for zero interruptions.",
+    specs:["5kW SUN-SYNK","MPPT Controller","Smart BMS","App Monitoring"],
+    includes:["5kW SUN-SYNK Inverter","5 x 415W Panels","Lithium Battery Pack","Full Installation","Commissioning & Training","5-Year Warranty"],
+    rating:5.0, reviews:62
+  },
+  {
+    id:3, name:"5kW Deye Transformer", category:"hybrid",
+    price:2280, emoji:"⚡",
+    badge:"", badgeClass:"",
+    img:"https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=600&q=80",
+    desc:"Deye's transformer-based 5kW inverter — built tough for Zimbabwe's grid conditions. Handles generator, grid, and solar input simultaneously for maximum reliability.",
+    specs:["5kW Deye","Transformer Based","3-in-1 Input","Heavy Duty"],
+    includes:["5kW Deye Transformer Inverter","5 x 415W Solar Panels","Battery Bank","Full Cabling","Professional Installation","5-Year Warranty"],
+    rating:4.8, reviews:31
+  },
+  {
+    id:4, name:"5.2kVA 48V Premium", category:"solar",
+    price:1650, emoji:"🌞",
+    badge:"", badgeClass:"",
+    img:"https://images.unsplash.com/photo-1497440001374-f26997328c1b?w=600&q=80",
+    desc:"A fully featured 5.2kVA 48V solar package designed for medium-large homes. Reliable off-grid operation with enough power for your entire household during load-shedding.",
+    specs:["5.2kVA 48V","4 x 415W Panels","MPPT Charge","Surge Protection"],
+    includes:["5.2kVA 48V Inverter","4 x 415W Panels","200Ah 48V Battery","Cabling & Accessories","Full Installation","Warranty"],
+    rating:4.8, reviews:28
+  },
+  {
+    id:5, name:"3.6kVA 24V System", category:"solar",
+    price:1370, emoji:"🔋",
+    badge:"", badgeClass:"",
+    img:"https://images.unsplash.com/photo-1580139456680-56d6591feaab?w=600&q=80",
+    desc:"Advanced 3.6kVA home package for medium-sized houses. Runs lights, TV, computers, fridge, and small appliances through extended load-shedding periods.",
+    specs:["3.6kVA 24V","3 x 415W Panels","60A MPPT","Pure Sine Wave"],
+    includes:["3.6kVA MUST Inverter","3 x 415W Solar Panels","24V 200Ah Battery Bank","Mounting Hardware & Cabling","Professional Installation","5-Year Warranty"],
+    rating:4.7, reviews:41
+  },
+  {
+    id:6, name:"3.2kW MUST Package", category:"solar",
+    price:1160, emoji:"🏠",
+    badge:"", badgeClass:"",
+    img:"https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=600&q=80",
+    desc:"The MUST 3.2kW is a no-nonsense home solar package that delivers exceptional value. Perfect for a 3–4 bedroom home that wants reliable power at an affordable price point.",
+    specs:["3.2kW MUST","2 x 415W Panels","50A MPPT","Auto Grid Switchover"],
+    includes:["3.2kW MUST Inverter","2 x 415W Solar Panels","100Ah 48V Battery","Full Installation & Wiring","5-Year Warranty"],
+    rating:4.8, reviews:55
+  },
+  {
+    id:7, name:"Svolt Lithium Battery 48V 200Ah", category:"battery",
+    price:1350, emoji:"🔌",
+    badge:"Hot", badgeClass:"hot",
+    img:"https://images.unsplash.com/photo-1620714223084-8fcacc2523cf?w=600&q=80",
+    desc:"Premium Svolt 48V 200Ah lithium battery — the upgrade your solar system deserves. Lasts 10x longer than lead-acid, charges faster, and delivers more usable capacity.",
+    specs:["48V 200Ah","Lithium LiFePO4","10-Year Lifespan","Built-in BMS"],
+    includes:["48V 200Ah Svolt Lithium Battery","Integrated BMS Protection","Battery Cables & Connectors","Installation & Configuration","10-Year Battery Warranty"],
+    rating:5.0, reviews:38
+  },
+  {
+    id:8, name:"Deye Lithium Battery 51.2V 230Ah", category:"battery",
+    price:1700, emoji:"⚡",
+    badge:"", badgeClass:"",
+    img:"https://images.unsplash.com/photo-1584449049259-20ff3e7bd090?w=600&q=80",
+    desc:"Deye's latest 51.2V 230Ah lithium battery — designed for seamless integration with Deye and SUN-SYNK inverters. Exceptional cycle life and thermal stability.",
+    specs:["51.2V 230Ah","LiFePO4 Chemistry","CAN Bus Communication","Rack Mountable"],
+    includes:["51.2V 230Ah Deye Battery","Smart BMS & Monitoring","Communication Cables","Professional Installation","10-Year Battery Warranty"],
+    rating:4.9, reviews:22
+  },
+  {
+    id:9, name:"Svolt Lithium 25.6V Compact", category:"battery",
+    price:400, emoji:"🔋",
+    badge:"", badgeClass:"",
+    img:"",
+    desc:"Compact and affordable 25.6V lithium battery — perfect for small starter systems or as an add-on to upgrade existing setups. Lightweight and easy to install.",
+    specs:["25.6V Lithium","Compact Design","Built-in BMS","Portable"],
+    includes:["25.6V Svolt Lithium Battery","BMS Protection Board","Terminals & Cables","Installation Guide"],
+    rating:4.6, reviews:19
+  },
+  {
+    id:10, name:"1.5kVA Starter Package", category:"starter",
+    price:680, emoji:"💡",
+    badge:"", badgeClass:"",
+    img:"",
+    desc:"The perfect entry-level solar solution for apartments, small homes, or offices. Powers lights, phone chargers, TV, router, and small appliances through any load-shedding.",
+    specs:["1.5kVA Output","24V System","1 x 415W Panel","Easy Install"],
+    includes:["1.5kVA Inverter/Charger","1 x 415W Solar Panel","100Ah Battery","Cables & Accessories","Installation"],
+    rating:4.7, reviews:66
+  },
+  {
+    id:11, name:"1kVA Starter Package 🔥", category:"starter",
+    price:650, emoji:"⚡",
+    badge:"Budget Pick", badgeClass:"",
+    img:"",
+    desc:"Start your solar journey without breaking the bank. The 1kVA package keeps your lights on, TV running, WiFi up, and phones charging through every load-shedding session.",
+    specs:["1kVA Inverter","Lights + TV + WiFi","1 x 415W Panel","Plug & Play"],
+    includes:["1kVA Pure Sine Inverter","1 x 415W Solar Panel","80Ah Battery","Mounting & Cabling","Basic Installation"],
+    rating:4.8, reviews:89
+  }
+];
+
+// ═══════════════════ CART STATE ═══════════════════
+let cart = [];
+let currentProduct = null;
+let currentQty = 1;
+let activeFilter = 'all';
+
+// ═══════════════════ RENDER PRODUCTS ═══════════════════
+function renderProducts(filter='all'){
+  const grid = document.getElementById('productsGrid');
+  const filtered = filter==='all' ? products : products.filter(p=>p.category===filter);
+  grid.innerHTML = filtered.map(p=>`
+    <div class="product-card" onclick="openModal(${p.id})">
+      ${p.badge ? `<div class="product-badge ${p.badgeClass}">${p.badge}</div>` : ''}
+      ${p.img
+        ? `<img class="product-img" src="${p.img}" alt="${p.name}" loading="lazy">`
+        : `<div class="product-img-placeholder">${p.emoji}</div>`
+      }
+      <div class="product-body">
+        <div class="product-rating">
+          <span class="stars">${'★'.repeat(Math.floor(p.rating))}${p.rating%1?'½':''}</span>
+          <span class="rating-count">(${p.reviews} reviews)</span>
+        </div>
+        <div class="product-name">${p.name}</div>
+        <div class="product-desc">${p.desc.slice(0,90)}...</div>
+        <div class="product-specs">
+          ${p.specs.map(s=>`<span class="spec-tag"><i class="fas fa-check"></i>${s}</span>`).join('')}
+        </div>
+        <div class="product-footer">
+          <div class="product-price"><span class="currency">US$</span>${p.price.toLocaleString()}</div>
+          <button class="add-cart" onclick="event.stopPropagation();quickAddToCart(${p.id})">
+            <i class="fas fa-cart-plus"></i> Add
+          </button>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ═══════════════════ FILTER ═══════════════════
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    renderProducts(activeFilter);
+  });
+});
+
+// ═══════════════════ MODAL ═══════════════════
+function openModal(id){
+  const p = products.find(x=>x.id===id);
+  if(!p)return;
+  currentProduct = p;
+  currentQty = 1;
+  document.getElementById('qtyNum').textContent = 1;
+  document.getElementById('modalTag').textContent = p.category.toUpperCase() + ' SYSTEM';
+  document.getElementById('modalTitle').textContent = p.name;
+  document.getElementById('modalPrice').textContent = `US$${p.price.toLocaleString()}`;
+  document.getElementById('modalDesc').textContent = p.desc;
+  document.getElementById('modalIncludes').innerHTML = p.includes.map(i=>`<li>${i}</li>`).join('');
+  const imgSide = document.getElementById('modalImgSide');
+  if(p.img){
+    imgSide.innerHTML = `<img src="${p.img}" alt="${p.name}" style="width:100%;height:100%;object-fit:cover">`;
+  }else{
+    imgSide.innerHTML = `<div class="modal-img-placeholder" style="height:400px">${p.emoji}</div>`;
+  }
+  const waText = encodeURIComponent(`Hi Power Grid! I'm interested in the ${p.name} at US$${p.price}. Can you provide more details?`);
+  document.getElementById('modalWaBtn').href = `https://wa.me/263788888390?text=${waText}`;
+  document.getElementById('productModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+function closeModal(){
+  document.getElementById('productModal').classList.remove('open');
+  document.body.style.overflow='';
+}
+document.getElementById('productModal').addEventListener('click',e=>{if(e.target===e.currentTarget)closeModal()});
+
+function changeQty(delta){
+  currentQty = Math.max(1,currentQty+delta);
+  document.getElementById('qtyNum').textContent = currentQty;
+}
+
+function addToCartFromModal(){
+  if(!currentProduct)return;
+  for(let i=0;i<currentQty;i++) addItem(currentProduct);
+  closeModal();
+  showToast(`${currentProduct.name} added to cart!`);
+  toggleCart();
+}
+
+function quickAddToCart(id){
+  const p = products.find(x=>x.id===id);
+  if(!p)return;
+  addItem(p);
+  showToast(`${p.name} added to cart!`);
+}
+
+// ═══════════════════ CART ═══════════════════
+function addItem(p){
+  const existing = cart.find(x=>x.id===p.id);
+  if(existing){existing.qty++}else{cart.push({...p,qty:1})}
+  updateCartUI();
+}
+
+function removeItem(id){
+  cart = cart.filter(x=>x.id!==id);
+  updateCartUI();
+}
+
+function updateCartUI(){
+  const total = cart.reduce((s,x)=>s+x.price*x.qty,0);
+  const count = cart.reduce((s,x)=>s+x.qty,0);
+  document.getElementById('cartCount').textContent = count;
+  document.getElementById('cartTotal').textContent = `US$${total.toLocaleString()}`;
+  const itemsEl = document.getElementById('cartItems');
+  if(cart.length===0){
+    itemsEl.innerHTML = `<div class="cart-empty"><i class="fas fa-solar-panel"></i><p>Your cart is empty.<br>Add a solar system to get started!</p></div>`;
+  }else{
+    itemsEl.innerHTML = cart.map(x=>`
+      <div class="cart-item">
+        <div class="cart-item-icon">${x.emoji}</div>
+        <div class="cart-item-info">
+          <div class="cart-item-name">${x.name}</div>
+          <div style="font-size:12px;color:var(--muted);margin-bottom:4px">Qty: ${x.qty}</div>
+          <div class="cart-item-price">US$${(x.price*x.qty).toLocaleString()}</div>
+        </div>
+        <button class="cart-item-remove" onclick="removeItem(${x.id})"><i class="fas fa-trash-alt"></i></button>
+      </div>
+    `).join('');
+  }
+  // Update WA order button
+  const summary = cart.map(x=>`${x.qty}x ${x.name} @ US$${x.price}`).join(', ');
+  const waText = encodeURIComponent(`Hi Power Grid! I'd like to order the following:\n${summary}\nTotal: US$${total.toLocaleString()}\n\nPlease confirm availability and payment details.`);
+  document.getElementById('waOrderBtn').href = `https://wa.me/263788888390?text=${waText}`;
+}
+
+function toggleCart(){
+  document.getElementById('cartSidebar').classList.toggle('open');
+  document.getElementById('cartOverlay').classList.toggle('open');
+}
+
+function checkout(){
+  if(cart.length===0){showToast('Your cart is empty!');return;}
+  document.getElementById('waOrderBtn').click();
+}
+
+// ═══════════════════ TOAST ═══════════════════
+function showToast(msg){
+  const t=document.getElementById('toast');
+  document.getElementById('toastMsg').textContent=msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),3000);
+}
+
+// ═══════════════════ HAMBURGER ═══════════════════
+document.getElementById('hamburger').addEventListener('click',()=>{
+  document.getElementById('mobileMenu').classList.toggle('open');
+});
+
+// ═══════════════════ NAVBAR SCROLL ═══════════════════
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').style.boxShadow=window.scrollY>20?'0 4px 30px rgba(0,0,0,0.4)':'none';
+});
+
+// ═══════════════════ SCROLL ANIMATIONS ═══════════════════
+const obs=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')});
+},{threshold:0.08,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.aos').forEach(el=>obs.observe(el));
+
+// ═══════════════════ FORM SUBMIT ═══════════════════
+function submitQuote(e){
+  const btn=e.currentTarget;
+  btn.innerHTML='<i class="fas fa-spinner fa-spin"></i> Sending...';
+  btn.disabled=true;
+  setTimeout(()=>{
+    btn.innerHTML='<i class="fas fa-check"></i> SENT! WE\'LL CALL YOU SHORTLY';
+    btn.style.background='var(--green)';
+    setTimeout(()=>{btn.innerHTML='<i class="fas fa-paper-plane"></i> SEND QUOTE REQUEST';btn.style.background='';btn.disabled=false;},5000);
+  },1800);
+}
+
+// ═══════════════════ SMOOTH SCROLL ═══════════════════
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',e=>{
+    const href=a.getAttribute('href');
+    if(href==='#')return;
+    const target=document.querySelector(href);
+    if(target){e.preventDefault();const top=target.getBoundingClientRect().top+window.scrollY-80;window.scrollTo({top,behavior:'smooth'});}
+  });
+});
+
+// ═══════════════════ INIT ═══════════════════
+renderProducts();
+</script>
+</body>
+</html>
